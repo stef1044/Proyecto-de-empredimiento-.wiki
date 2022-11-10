@@ -1,6 +1,6 @@
 integrantes: 
--Luisa Fernanda Pérez
--Stefanny Muñoz Álvarez
+
+Luisa Fernanda Pérez & Stefanny Muñoz Álvarez
 
 grado 11° 
 
